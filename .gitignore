@@ -4,8 +4,8 @@
 .pi/mcporter.json
 .introspection/local.json
 
-# Dependencies; no trailing slash, so a node_modules symlink (fakes/) is ignored too
-node_modules
+# Dependencies
+node_modules/
 
 # Secrets. `introspection dev` stages with `git add -A`, so anything untracked
 # and un-ignored here travels to the cloud inside the development patch.
