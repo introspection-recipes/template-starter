@@ -4,8 +4,8 @@
 .pi/mcporter.json
 .introspection/local.json
 
-# Dependencies
-node_modules/
+# Dependencies; no trailing slash, so a node_modules symlink (fakes/) is ignored too
+node_modules
 
 # Secrets. `introspection dev` stages with `git add -A`, so anything untracked
 # and un-ignored here travels to the cloud inside the development patch.
@@ -14,3 +14,7 @@ node_modules/
 
 # Eval run output from `introspection eval run`
 eval-runs/
+
+# Python bytecode from running the Harbor checks locally
+__pycache__/
+*.py[cod]
